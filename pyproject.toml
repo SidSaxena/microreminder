@@ -1,0 +1,24 @@
+[project]
+name = "microreminder"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.10.1",
+    "faster-whisper>=1.2.0",
+    "pillow>=11.3.0",
+    "plyer>=2.1.0",
+    "pync>=2.0.3",
+    "pyobjus>=1.2.3",
+    "pystray>=0.19.5",
+    "requests>=2.32.5",
+    "scipy>=1.16.1",
+    "silero-vad>=6.0.0",
+    "simpleaudio>=1.0.4",
+    "sounddevice>=0.5.2",
+    "sqlalchemy>=2.0.43",
+    "timm>=1.0.19",
+    "torch>=2.8.0",
+    "transformers>=4.56.0",
+]
